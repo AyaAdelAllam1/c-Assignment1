@@ -69,7 +69,6 @@ namespace c_Assignment1
         }
     }
 
-    // =================== Example Usage ===================
     class Program
     {
         static void Main(string[] args)
